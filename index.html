@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Gifts Arabia</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Playfair Display', serif;
+      background-color: #faf7f2;
+      color: #2b2b2b;
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+    }
+
+    header img {
+      width: 160px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 52px;
+      font-weight: normal;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #666;
+    }
+
+    /* FOUNDER NOTE */
+    .founder-note {
+      max-width: 900px;
+      margin: 100px auto;
+      padding: 0 30px;
+      text-align: center;
+    }
+
+    .founder-note h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 42px;
+      margin-bottom: 6px;
+    }
+
+    .founder-note h3 {
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #b08c4f;
+      margin-bottom: 36px;
+    }
+
+    .founder-note p {
+      font-size: 17px;
+      line-height: 1.9;
+      color: #4f4f4f;
+      margin-bottom: 24px;
+    }
+
+    /* PRODUCTS */
+    .products {
+      max-width: 1200px;
+      margin: 80px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .product-card h3 {
+      padding: 18px;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    /* INSTAGRAM */
+    .instagram {
+      text-align: center;
+      margin: 80px 0;
+    }
+
+    .instagram a {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: white;
+      background: #caa45d;
+      padding: 14px 26px;
+      border-radius: 40px;
+      font-size: 18px;
+      transition: background 0.3s ease;
+    }
+
+    .instagram a:hover {
+      background: #b08c4f;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      color: #777;
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 56px;
+      height: 56px;
+      background: #25d366;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+      z-index: 1000;
+      transition: transform 0.25s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-4px);
+    }
+
+    /* IMAGE MODAL */
+    .image-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.75);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      z-index: 2000;
+    }
+
+    .image-modal.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .image-modal img {
+      max-width: 90%;
+      max-height: 85%;
+      border-radius: 14px;
+    }
+
+    .close-modal {
+      position: absolute;
+      top: 30px;
+      right: 40px;
+      font-size: 36px;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="images/logo.png" alt="Royal Gifts Arabia Logo">
+    <h1>Royal Gifts Arabia</h1>
+    <p>Luxury curated gifts for special moments</p>
+  </header>
+
+  <!-- FOUNDER NOTE -->
+  <section class="founder-note">
+    <h2>Note from the Visionary</h2>
+    <h3>Mrs Sanaa Omar</h3>
+
+    <p>
+      As a passionate entrepreneur with a deep appreciation for luxury, elegance,
+      and the art of thoughtful gifting, the mission is to redefine the gifting
+      experience by offering exquisite, high-quality, and meaningful gifts for
+      every occasion.
+    </p>
+
+    <p>
+      Driven by a commitment to excellence and a keen eye for detail, we personally
+      curate each item, ensuring that every product reflects sophistication,
+      craftsmanship, and exclusivity.
+    </p>
+
+    <p>
+      Our vision is to become a trusted destination for luxury gifting with
+      unparalleled service and care.
+    </p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <div class="product-card"><img src="images/product1.png"><h3>Premium Gift Basket</h3></div>
+    <div class="product-card"><img src="images/product2.png"><h3>Ramadan Special Hamper</h3></div>
+    <div class="product-card"><img src="images/product3.png"><h3>Luxury Dates & Treats</h3></div>
+    <div class="product-card"><img src="images/product4.png"><h3>Elegant Celebration Box</h3></div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="instagram">
+    <a href="https://www.instagram.com/royalgiftsarabia/" target="_blank">
+      <i class="fab fa-instagram"></i>
+      Visit Our Instagram
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Royal Gifts Arabia. All rights reserved.
+  </footer>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/96897862026" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- IMAGE MODAL -->
+  <div class="image-modal" id="imageModal">
+    <span class="close-modal">&times;</span>
+    <img id="modalImg">
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    const cards = document.querySelectorAll('.product-card img');
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.getElementById('modalImg');
+    const closeBtn = document.querySelector('.close-modal');
+
+    cards.forEach(img => {
+      img.addEventListener('click', () => {
+        modal.classList.add('active');
+        modalImg.src = img.src;
+      });
+    });
+
+    closeBtn.addEventListener('click', () => {
+      modal.classList.remove('active');
+    });
+
+    modal.addEventListener('click', e => {
+      if (e.target === modal) {
+        modal.classList.remove('active');
+      }
+    });
+  </script>
+
+</body>
+</html>
